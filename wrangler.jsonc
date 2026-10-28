@@ -12,7 +12,7 @@
 	},
 	"compatibility_flags": [
 	],
-	"vars":{"Notesnook-Server-Url": "https://api.notesnook.com/"},
+	"vars":{"Notesnook-Server-Url": "https://api.notesnook.com"},
 	"keep_vars": true,
 	"build": {
 		"watch_dir": "./src",
